@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal</title>
+</head>
+<body>
+    <h1>Chitkara University - Student Registration Portal</h1>
+    <form action="#" method="post">
+        <p>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" value="Saumya Singh">
+        </p>
+
+        <p>
+            <label for="rollno">Roll Number:</label><br>
+            <input type="text" id="rollno" name="rollno" value="2610990241">
+        </p>
+
+        <p>
+            <label for="email">College Email:</label><br>
+            <input type="text" id="email" name="email" value="saumya0241.becse26@chitkara.com">
+        </p>
+
+        <p>
+            <label for="password">Create Portal Password:</label><br>
+            <input type="password" id="password" name="password">
+        </p>
+
+        <p>
+            Gender:<br>
+            <input type="radio" id="female" name="gender" value="Female" checked>
+            <label for="female">Female</label>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+        </p>
+
+        <p>
+            <label for="branch">Select Branch:</label><br>
+            <select id="branch" name="branch">
+                <option value="cse-core" selected>BE CSE Core (1st Year)</option>
+                <option value="cse-ai">BE CSE (AI &amp; ML)</option>
+                <option value="ece">BE Electronics &amp; Communication</option>
+            </select>
+        </p>
+
+        <p>
+            Technical Interests:<br>
+            <input type="checkbox" id="web" name="interest" value="Web Development" checked>
+            <label for="web">Web Development</label>
+            <input type="checkbox" id="cp" name="interest" value="Competitive Programming">
+            <label for="cp">Competitive Programming</label>
+            <input type="checkbox" id="ai" name="interest" value="Artificial Intelligence">
+            <label for="ai">Artificial Intelligence</label>
+        </p>
+
+        <p>
+            <label for="address">Permanent Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="40">Chitkara University, Rajpura, Punjab - 140401</textarea>
+        </p>
+
+        <p>
+            <button type="submit">Register Student</button>
+            <button type="reset">Clear Form</button>
+        </p>
+    </form>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Pseudo-classes &amp; Pseudo-elements</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background-color: #f4f4f9;
+        }
+        h1::before {
+            content: "★ ";
+            color: #eab308;
+        }
+        h1::after {
+            content: " ★";
+            color: #eab308;
+        }
+        .notice-list li {
+            padding: 10px;
+            margin: 8px 0;
+            background: white;
+            list-style: none;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        /* Pseudo-classes */
+        .notice-list li:first-child {
+            border-left: 5px solid #dc2626;
+        }
+        .notice-list li:hover {
+            background-color: #e0e7ff;
+            cursor: pointer;
+        }
+        /* Pseudo-elements inserting functional badges */
+        .new-badge::after {
+            content: " [NEW]";
+            color: #dc2626;
+            font-weight: bold;
+            font-size: 0.85em;
+        }
+        .quote::before {
+            content: "“";
+            font-size: 2rem;
+            color: #4f46e5;
+        }
+        .quote::after {
+            content: "”";
+            font-size: 2rem;
+            color: #4f46e5;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSE Department Notice Board</h1>
+    <ul class="notice-list">
+        <li class="new-badge">IWT Practical File Submission for Batch 2026</li>
+        <li>Mid-Semester Examination Date Sheet Released</li>
+        <li>Coding Club Recruitment Drive for 1st Year Students</li>
+    </ul>
+
+    <p class="quote">Clean code always looks like it was written by someone who cares.</p>
+    <p>Student: Saumya Singh | Roll No: 2610990241</p>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Transforms, Transitions &amp; Animations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #0f172a;
+            color: white;
+            padding: 40px;
+        }
+        @keyframes pulseGlow {
+            0% { transform: scale(1); box-shadow: 0 0 5px #38bdf8; }
+            50% { transform: scale(1.05); box-shadow: 0 0 20px #38bdf8; }
+            100% { transform: scale(1); box-shadow: 0 0 5px #38bdf8; }
+        }
+        .badge {
+            display: inline-block;
+            padding: 8px 18px;
+            background-color: #0284c7;
+            border-radius: 20px;
+            animation: pulseGlow 2s infinite;
+            margin-bottom: 25px;
+        }
+        .anim-card {
+            width: 300px;
+            margin: 20px auto;
+            padding: 25px;
+            background-color: #1e293b;
+            border-radius: 10px;
+            transition: transform 0.4s ease, background-color 0.4s ease;
+        }
+        .anim-card:hover {
+            transform: translateY(-10px) rotate(1deg);
+            background-color: #334155;
+        }
+        .anim-btn {
+            padding: 12px 24px;
+            background-color: #22c55e;
+            color: #052e16;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s ease, background-color 0.3s ease;
+        }
+        .anim-btn:hover {
+            transform: scale(1.1);
+            background-color: #4ade80;
+        }
+    </style>
+</head>
+<body>
+    <div class="badge">Live Web Dev Workshop 2026</div>
+    <div class="anim-card">
+        <h2>Interactive CSE Card</h2>
+        <p>Hover over this card to see smooth CSS 2D transform and transition effects.</p>
+        <p><strong>Saumya Singh (2610990241)</strong></p>
+        <button class="anim-btn">Explore Projects</button>
+    </div>
+</body>
+</html>

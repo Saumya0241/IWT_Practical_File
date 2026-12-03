@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chitkara Student Portal - Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f9; color: #333; }
+        header { background-color: #b71c1c; color: white; padding: 15px 30px; }
+        nav { background-color: #263238; padding: 10px 30px; }
+        nav a { color: white; text-decoration: none; margin-right: 20px; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 900px; margin: 20px auto; padding: 20px; background: white; border-radius: 6px; }
+        .card { border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; border-radius: 5px; }
+        .btn { background-color: #b71c1c; color: white; border: none; padding: 10px 16px; border-radius: 4px; cursor: pointer; }
+        .feedback { background-color: #e8f5e9; color: #2e7d32; border-left: 4px solid #2e7d32; padding: 10px; margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chitkara University Student Portal</h1>
+        <p>Welcome, Saumya Singh | Roll No: 2610990241 | BE CSE Core (1st Semester)</p>
+    </header>
+
+    <nav>
+        <a href="#profile">Profile</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#query">Raise Query</a>
+    </nav>
+
+    <div class="container">
+        <section id="profile" class="card">
+            <h2>Student Profile Summary</h2>
+            <p><strong>Name:</strong> Saumya Singh</p>
+            <p><strong>Roll Number:</strong> 2610990241</p>
+            <p><strong>Program:</strong> BE CSE Core (1st Year, Sem 1)</p>
+            <p><strong>Email:</strong> saumya0241.becse26@chitkara.com</p>
+        </section>
+
+        <section id="attendance" class="card">
+            <h2>Current Attendance Status</h2>
+            <p>Introduction to Web Technologies (26CSE0106): <strong>94%</strong></p>
+            <button class="btn" onclick="alert('Attendance report downloaded!')">Download Report</button>
+        </section>
+
+        <section id="query" class="card">
+            <h2>Academic Helpdesk Form</h2>
+            <form onsubmit="event.preventDefault(); document.getElementById('msg').style.display='block';">
+                <label for="topic">Select Category:</label><br>
+                <select id="topic" style="padding: 6px; width: 100%; margin: 8px 0;">
+                    <option>Practical File Submission</option>
+                    <option>Timetable Clarification</option>
+                    <option>Library Access</option>
+                </select>
+                <label for="desc">Message:</label><br>
+                <textarea id="desc" rows="3" style="width: 100%; margin: 8px 0;" placeholder="Enter your query..."></textarea>
+                <button type="submit" class="btn">Submit Query</button>
+            </form>
+            <div id="msg" class="feedback" style="display:none;">
+                Success: Your request has been logged for Roll No. 2610990241.
+            </div>
+        </section>
+    </div>
+</body>
+</html>

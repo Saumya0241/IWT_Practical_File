@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Student Portal - Chitkara University</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #111; background: #fff; }
+        .skip-link { position: absolute; left: -999px; background: #000; color: #fff; padding: 8px; }
+        .skip-link:focus { left: 10px; top: 10px; }
+        a:focus, button:focus, input:focus { outline: 3px solid #005fcc; outline-offset: 2px; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+    <header role="banner">
+        <h1>Chitkara University Accessible Student Portal</h1>
+        <nav aria-label="Primary Navigation">
+            <ul>
+                <li><a href="#student-info" accesskey="1">Student Information</a></li>
+                <li><a href="#feedback-form" accesskey="2">Feedback Form</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section id="student-info" aria-labelledby="info-heading">
+            <h2 id="info-heading">Student Details</h2>
+            <img src="student-avatar.png" alt="Portrait icon representing student Saumya Singh" width="100" height="100">
+            <p><strong>Name:</strong> Saumya Singh</p>
+            <p><strong>Roll Number:</strong> 2610990241</p>
+            <p><strong>Course:</strong> 1st Year BE CSE Core</p>
+        </section>
+
+        <section id="feedback-form" aria-labelledby="form-heading">
+            <h2 id="form-heading">Course Accessibility Feedback</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Submit Your Feedback</legend>
+                    <p>
+                        <label for="acc-name">Student Name (Required):</label><br>
+                        <input type="text" id="acc-name" name="acc-name" value="Saumya Singh" aria-required="true" required>
+                    </p>
+                    <p>
+                        <label for="acc-email">University Email (Required):</label><br>
+                        <input type="email" id="acc-email" name="acc-email" value="saumya0241.becse26@chitkara.com" aria-required="true" required>
+                    </p>
+                    <p>
+                        <label for="acc-notes">Accessibility Suggestions:</label><br>
+                        <textarea id="acc-notes" name="acc-notes" rows="4" cols="40" aria-describedby="note-help"></textarea><br>
+                        <small id="note-help">Describe any screen-reader or keyboard navigation improvements needed.</small>
+                    </p>
+                    <button type="submit">Send Accessible Feedback</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>Developed by Saumya Singh (2610990241) | WCAG 2.1 Compliant Structure</p>
+    </footer>
+</body>
+</html>

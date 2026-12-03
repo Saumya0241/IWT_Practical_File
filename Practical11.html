@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Styling Methods - Inline, Internal, External</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            color: #991b1b;
+            text-align: center;
+            text-decoration: underline;
+            font-size: 2rem;
+        }
+        #internal-card {
+            background-color: #fef3c7;
+            border: 2px solid #d97706;
+            padding: 15px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Demonstrating Inline, Internal &amp; External CSS</h1>
+
+    <!-- Inline CSS -->
+    <p style="color: #065f46; background-color: #d1fae5; padding: 12px; font-style: italic; font-size: 1.1rem;">
+        This paragraph is styled using <strong>Inline CSS</strong>. Student: Saumya Singh (Roll No: 2610990241).
+    </p>
+
+    <div id="internal-card">
+        <h2>Internal CSS Section</h2>
+        <p>This section uses an ID selector defined inside the &lt;style&gt; tag in the &lt;head&gt; section.</p>
+    </div>
+
+    <div class="external-box">
+        <p class="styled-text">External CSS Section</p>
+        <p>This block demonstrates external CSS rules, relative units (rem, em), hex/RGB colors, and text spacing.</p>
+    </div>
+</body>
+</html>

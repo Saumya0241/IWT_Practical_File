@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Cafeteria Food Menu - Flexbox</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff8f1;
+        }
+        header {
+            background-color: #c2410c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+            padding: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .menu-item {
+            flex: 1 1 250px;
+            max-width: 300px;
+            background: white;
+            border: 1px solid #fed7aa;
+            border-radius: 8px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .tag {
+            background-color: #ffedd5;
+            color: #9a3412;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            align-self: flex-start;
+        }
+        .cost {
+            font-weight: bold;
+            color: #c2410c;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chitkara Square One - Cafeteria Menu</h1>
+        <p>Curated by Saumya Singh (Roll No: 2610990241)</p>
+    </header>
+
+    <div class="menu-container">
+        <div class="menu-item">
+            <span class="tag">Bestseller</span>
+            <h3>Paneer Tikka Wrap</h3>
+            <p>Grilled cottage cheese with mint chutney wrapped in whole wheat flatbread.</p>
+            <div class="cost">₹90</div>
+        </div>
+        <div class="menu-item">
+            <span class="tag">Beverage</span>
+            <h3>Cold Coffee with Ice Cream</h3>
+            <p>Chilled blended espresso topped with vanilla scoop and chocolate drizzle.</p>
+            <div class="cost">₹80</div>
+        </div>
+        <div class="menu-item">
+            <span class="tag">Snack</span>
+            <h3>Masala French Fries</h3>
+            <p>Crispy golden fries tossed in spicy peri-peri seasoning.</p>
+            <div class="cost">₹70</div>
+        </div>
+        <div class="menu-item">
+            <span class="tag">Healthy</span>
+            <h3>Fresh Fruit Bowl</h3>
+            <p>Seasonal diced watermelon, papaya, apple, and pomegranate.</p>
+            <div class="cost">₹65</div>
+        </div>
+    </div>
+</body>
+</html>

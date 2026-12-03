@@ -1,0 +1,23 @@
+/* External CSS demonstrating selectors, colors, units, and typography */
+body {
+    font-family: 'Georgia', serif;
+    font-size: 16px;
+    line-height: 1.7;
+    background-color: #f9fafb;
+    color: #1f2937;
+    margin: 2rem;
+}
+
+.external-box {
+    background-color: #e0f2fe;
+    border-left: 5px solid #0284c7;
+    padding: 1.2em;
+    margin-top: 15px;
+}
+
+.styled-text {
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    color: #0369a1;
+}

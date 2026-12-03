@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Validated Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Portal (With HTML5 Validation)</h1>
+    <form action="#" method="post">
+        <p>
+            <label for="sname">Full Name (Alphabets only):</label><br>
+            <input type="text" id="sname" name="sname" value="Saumya Singh"
+                   pattern="[A-Za-z\s]{3,40}" minlength="3" maxlength="40" required>
+        </p>
+
+        <p>
+            <label for="sroll">Roll Number (10 Digits):</label><br>
+            <input type="text" id="sroll" name="sroll" value="2610990241"
+                   pattern="[0-9]{10}" maxlength="10" title="Enter 10-digit University Roll Number" required>
+        </p>
+
+        <p>
+            <label for="semail">University Email:</label><br>
+            <input type="email" id="semail" name="semail" value="saumya0241.becse26@chitkara.com" required>
+        </p>
+
+        <p>
+            <label for="age">Age (17 to 25):</label><br>
+            <input type="number" id="age" name="age" value="18" min="17" max="25" required>
+        </p>
+
+        <p>
+            <label for="sem">Current Semester (1 to 8):</label><br>
+            <input type="number" id="sem" name="sem" value="1" min="1" max="8" required>
+        </p>
+
+        <p>
+            <label for="spass">Password (Min 8 characters):</label><br>
+            <input type="password" id="spass" name="spass" minlength="8" maxlength="20" required>
+        </p>
+
+        <p>
+            <label for="phone">Mobile Number (10 digits):</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[6-9][0-9]{9}" placeholder="9876543210" required>
+        </p>
+
+        <p>
+            <input type="checkbox" id="terms" required>
+            <label for="terms">I confirm that the above details are accurate.</label>
+        </p>
+
+        <button type="submit">Submit Validated Form</button>
+    </form>
+</body>
+</html>

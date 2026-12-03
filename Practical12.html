@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors, Specificity &amp; Inheritance</title>
+    <style>
+        /* Inheritance: font-family and color inherited by child elements */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #222222;
+            background-color: #f3f4f6;
+            padding: 20px;
+        }
+
+        /* Element Selector (Specificity: 0,0,1) */
+        p {
+            color: #374151;
+            font-size: 16px;
+        }
+
+        /* Class Selector (Specificity: 0,1,0) */
+        .highlight {
+            color: #1d4ed8;
+            font-weight: bold;
+        }
+
+        /* ID Selector (Specificity: 1,0,0) - Overrides class & element selectors */
+        #roll-number {
+            color: #b91c1c;
+            background-color: #fee2e2;
+            padding: 6px 10px;
+            display: inline-block;
+        }
+
+        /* Attribute Selector */
+        a[target="_blank"] {
+            color: #047857;
+            text-decoration: none;
+            border-bottom: 1px dashed #047857;
+        }
+
+        /* Combined / Descendant & Child Selectors */
+        .profile-card > h2 {
+            border-bottom: 2px solid #111827;
+            padding-bottom: 5px;
+        }
+
+        .profile-card ul li {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <h2>Student Academic Profile</h2>
+        <p>Name: <span class="highlight">Saumya Singh</span></p>
+        <p id="roll-number" class="highlight">Roll No: 2610990241 (ID overrides Class specificity)</p>
+        <p>Program: 1st Year, BE Computer Science &amp; Engineering (Core)</p>
+        <p>University: Chitkara University, Punjab</p>
+
+        <h3>Enrolled Courses</h3>
+        <ul>
+            <li>Introduction to Web Technologies (26CSE0106)</li>
+            <li>Problem Solving using C</li>
+            <li>Engineering Mathematics - I</li>
+        </ul>
+
+        <p>Contact: <a href="mailto:saumya0241.becse26@chitkara.com" target="_blank">saumya0241.becse26@chitkara.com</a></p>
+    </div>
+</body>
+</html>

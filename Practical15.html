@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Campus Chronicle - Responsive News Portal</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Georgia, serif; font-size: 1rem; line-height: 1.6; background: #f8fafc; }
+        .hero {
+            height: 25vh;
+            background-color: #0f172a;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 1rem;
+        }
+        .hero h1 { font-size: 2.2rem; }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            padding: 2rem 5vw;
+        }
+        .news-card {
+            background: white;
+            padding: 1.25rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+        }
+        /* Tablet Breakpoint */
+        @media (max-width: 900px) {
+            .news-grid { grid-template-columns: repeat(2, 1fr); }
+            .hero h1 { font-size: 1.8rem; }
+        }
+        /* Mobile Breakpoint */
+        @media (max-width: 600px) {
+            .news-grid { grid-template-columns: 1fr; }
+            .hero { height: 30vh; }
+            .hero h1 { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <h1>Chitkara Campus Chronicle</h1>
+        <p>Editor: Saumya Singh (2610990241) | 1st Year CSE Core</p>
+    </header>
+
+    <main class="news-grid">
+        <article class="news-card">
+            <h2>Smart India Hackathon Orientation</h2>
+            <p>1st-year CSE students attended an interactive workshop on problem-solving and web prototyping.</p>
+        </article>
+        <article class="news-card">
+            <h2>New AI &amp; Cloud Computing Lab Inaugurated</h2>
+            <p>The Department of CSE launched high-performance GPU workstations for student research.</p>
+        </article>
+        <article class="news-card">
+            <h2>Annual Sports Meet Registrations Open</h2>
+            <p>Students from all engineering batches can register online through the student portal.</p>
+        </article>
+    </main>
+</body>
+</html>
